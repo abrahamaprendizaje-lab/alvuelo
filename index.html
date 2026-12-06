@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Al Vuelo | Fotografía y video con dron en CDMX</title>
-<meta name="description" content="Fotografía aérea, video 4K y recorridos con dron en toda la CDMX. Entrega en 24-48 h con edición profesional incluida.">
+<title>Al Vuelo | Vuelos con dron y recuerdos en video y foto en CDMX</title>
+<meta name="description" content="Vuelos con dron en la CDMX: recuerdo en video y fotos desde el aire y acceso a zonas de difícil acceso. Cotiza por WhatsApp.">
 <meta property="og:title" content="Al Vuelo | Dron en CDMX">
-<meta property="og:description" content="Tu proyecto desde el cielo en CDMX, entregado en tiempo récord.">
+<meta property="og:description" content="Vuelos con dron y recuerdos en video y foto desde el aire en CDMX. Cotiza por WhatsApp.">
 <meta property="og:image" content="https://static.wixstatic.com/media/9a8001_f3df4c2b0b244d388168ae01eb590e52~mv2.jpg/v1/fill/w_1200,h_630,al_c,q_80/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,6 +90,12 @@ header{position:sticky;top:0;z-index:50;background:rgba(11,15,25,.96);backdrop-f
 .pers{max-width:760px;margin:40px auto 0;border:2px solid var(--amber);border-radius:14px;padding:34px;text-align:center;background:var(--bg);box-shadow:0 0 40px rgba(245,158,11,.12)}
 .pers h3{font-size:28px;margin-bottom:12px}
 .pers p{margin-bottom:22px;font-weight:500}
+/* cta */
+.cta-big{max-width:860px;margin:0 auto;text-align:center;border:2px solid var(--amber);border-radius:18px;padding:56px 32px;background:var(--bg);box-shadow:0 0 50px rgba(245,158,11,.14)}
+.cta-big h2{font-size:clamp(28px,4vw,42px);margin-bottom:16px}
+.cta-big p{color:#E6EAF2;font-weight:500;max-width:620px;margin:0 auto 30px}
+.btn.xl{font-size:clamp(18px,3vw,24px);padding:20px 38px;border-radius:10px;font-family:Montserrat,Arial,sans-serif;font-weight:800;letter-spacing:.4px}
+.cta-big small{display:block;margin-top:22px;color:var(--muted);font-size:14px}
 /* portfolio */
 .port img{width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover}
 /* faq */
@@ -150,13 +156,12 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
   </button>
   <nav class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
    <a href="#inicio">Inicio</a>
-   <a href="#servicios">Servicios</a>
-   <a href="#paquetes">Paquetes</a>
+   <a href="#servicios">Qué hacemos</a>
    <a href="#portafolio">Portafolio</a>
    <a href="#traslado">Traslado</a>
    <a href="#preguntas">Preguntas</a>
    <a href="#contacto">Contacto</a>
-   <a class="btn" href="#paquetes">Reservar Vuelo</a>
+   <a class="btn" href="#cotizar">Cotizar</a>
   </nav>
  </div>
 </header>
@@ -164,78 +169,49 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
 <main>
 <section class="hero" id="inicio">
  <div class="wrap">
-  <h1>Tu proyecto desde el cielo en CDMX, entregado en tiempo récord.</h1>
-  <p>Fotografía aérea, video 4K y recorridos dinámicos con entrega express en 24-48h y edición profesional incluida. Operamos con tecnología DJI Neo ultracompacta y segura.</p>
-  <a class="btn" href="#paquetes">Reservar Vuelo</a>
+  <h1>Llévate un recuerdo desde el cielo en CDMX.</h1>
+  <p>Vuelos con dron para grabar video y tomar fotos al aire libre. Volamos con un DJI Neo ultracompacto y seguro. Cuéntanos qué quieres y te cotizamos por WhatsApp.</p>
+  <a class="btn" href="#cotizar">Cotización por WhatsApp</a>
  </div>
 </section>
 
 <section class="features">
  <div class="wrap grid4">
-  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_8aeba493fac948ed9a8df359337359d0~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i1.jpg" alt=""><h3>Cobertura 100% CDMX</h3><p>Nos movemos a cualquier alcaldía. Según la zona, puede sumarse un cargo de traslado.</p></div>
-  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_ad64b43b42864de78ecd7d9464d06444~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i2.jpg" alt=""><h3>Entrega Express</h3><p>Material editado listo en 24 a 48 horas para que tu proyecto avance rápido.</p></div>
-  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_1a7877219cc641ad90c0e478f7f0d0a9~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i3.jpg" alt=""><h3>Edición Incluida</h3><p>Corrección de color, cortes dinámicos y música listos para publicar.</p></div>
+  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_8aeba493fac948ed9a8df359337359d0~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i1.jpg" alt=""><h3>Cobertura CDMX</h3><p>Nos movemos a cualquier alcaldía. Según la zona, puede sumarse un cargo de traslado.</p></div>
+  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_ad64b43b42864de78ecd7d9464d06444~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i2.jpg" alt=""><h3>Dron ultracompacto</h3><p>Un DJI Neo ligero con protección de hélices, pensado para tomas sencillas y seguras al aire libre.</p></div>
+  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_1a7877219cc641ad90c0e478f7f0d0a9~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i3.jpg" alt=""><h3>Todo a tu medida</h3><p>No hay paquetes fijos: nos cuentas qué quieres y te cotizamos por WhatsApp.</p></div>
   <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_26ac0327ea1f4b9aa0bee857bf9afc6d~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i4.jpg" alt=""><h3>Pago Flexible</h3><p>Paga 40% al iniciar y 60% al finalizar, o si prefieres, todo hasta el final. Tarjeta, transferencia o efectivo.</p></div>
  </div>
 </section>
 
 <section class="sec" id="servicios">
  <div class="wrap">
-  <h2>Catálogo de Servicios</h2>
-  <p class="lead">Todo lo que podemos capturar desde el aire en la Ciudad de México.</p>
+  <h2>Qué hacemos</h2>
+  <p class="lead">Cosas sencillas que sí hace bien un dron ultracompacto, en exteriores y con buena luz.</p>
   <div class="grid3">
-   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_db4dbdf47fb94ec2aeab23b44c9e7b43~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s1.jpg" alt="Edificio residencial fotografiado con dron"><div><h3>Fotografía y Video Inmobiliario</h3><p>Tomas aéreas y recorridos fluidos en interiores y exteriores para acelerar ventas y rentas.</p></div></article>
-   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_559cdf4959c94dba88310fbb276c9929~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s2.jpg" alt="Obra en construcción vista desde arriba"><div><h3>Seguimiento de Obra y Construcción</h3><p>Bitácora visual periódica para arquitectos y constructoras con seguimiento en tiempo real.</p></div></article>
-   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_8666012801f94a0b8ecd5a2224e8b2a8~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s3.jpg" alt="Dron grabando un evento"><div><h3>Eventos Sociales y Corporativos</h3><p>Tomas dinámicas y seguras cerca de los invitados gracias a la protección integral de hélices.</p></div></article>
-   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_d1f78755bf4c49319b838532ea1b2fe0~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s4.jpg" alt="Inspección de azotea con dron"><div><h3>Inspecciones Visuales Técnicas</h3><p>Revisión segura de azoteas, fachadas y zonas altas sin andamios para máxima precisión.</p></div></article>
-   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_f59c30378b284f5297865c7d7615f2a2~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s5.jpg" alt="Mapeo de terreno con dron"><div><h3>Mapeo Visual y Fotogrametría</h3><p>Ortofotos y modelos visuales 2D/3D para análisis de terrenos y planificación estratégica.</p></div></article>
+   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_8666012801f94a0b8ecd5a2224e8b2a8~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s3.jpg" alt="Dron volando al aire libre"><div><h3>Vuelo recreativo</h3><p>Un vuelo para divertirte, ver tu zona desde arriba y pasarla bien con familia o amigos.</p></div></article>
+   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_9fb8d97a30074c1594e0b710bbbd8a42~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/p1.jpg" alt="Toma aérea de la ciudad"><div><h3>Recuerdo en video y fotos</h3><p>Tomas aéreas de tu casa, reunión, paseo o lugar favorito para guardar y compartir.</p></div></article>
+   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_d1f78755bf4c49319b838532ea1b2fe0~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s4.jpg" alt="Vista de una azotea desde el aire"><div><h3>Zonas de difícil acceso</h3><p>Llegamos a techos, terrenos y rincones al aire libre donde a pie es complicado ver o grabar.</p></div></article>
   </div>
+  <p class="note">Solo volamos en exteriores y con buena luz. No hacemos vuelos en interiores ni en lugares de poca iluminación.</p>
  </div>
 </section>
 
-<section class="sec pk-sec" id="paquetes">
+<section class="sec pk-sec" id="cotizar">
  <div class="wrap">
-  <h2 class="center">Paquetes</h2>
-  <p class="lead center" style="margin-left:auto;margin-right:auto;text-align:center">Elige tu paquete y aparta tu fecha por WhatsApp.</p>
-  <div class="grid3">
-   <article class="pk">
-    <img loading="lazy" src="https://static.wixstatic.com/media/9a8001_9fb8d97a30074c1594e0b710bbbd8a42~mv2.jpg/v1/fill/w_720,h_495,al_c,q_80/p1.jpg" alt="Toma aérea de la ciudad">
-    <div class="body"><h3>Paquete Express</h3><div class="meta">30 min de vuelo · 1 visita</div><div class="price">$1,000</div><div class="dep">40% al iniciar ($400) · 60% al finalizar, o todo al final</div>
-    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20reservar%20el%20Paquete%20Express%20(%241%2C000).%20Fecha%20y%20lugar%3A%20">Reservar Vuelo</a></div>
-   </article>
-   <article class="pk">
-    <img loading="lazy" src="https://static.wixstatic.com/media/9a8001_811b3af59a9c4b23ba4bf03bc84eca0a~mv2.jpg/v1/fill/w_720,h_495,al_c,q_80/p2.jpg" alt="Piloto de dron en una obra">
-    <div class="body"><h3>Paquete Pro Inmobiliario / Obra</h3><div class="meta">1 h de vuelo · hasta 2 visitas</div><div class="price">$2,200</div><div class="dep">40% al iniciar ($880) · 60% al finalizar, o todo al final</div>
-    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20reservar%20el%20Paquete%20Pro%20Inmobiliario%20%2F%20Obra%20(%242%2C200).%20Fecha%20y%20lugar%3A%20">Reservar Vuelo</a></div>
-   </article>
-   <article class="pk">
-    <img loading="lazy" src="https://static.wixstatic.com/media/9a8001_1841b97a2f4847bfb9309d1baeffc3f8~mv2.jpg/v1/fill/w_720,h_495,al_c,q_80/p3.jpg" alt="Dron en un evento corporativo">
-    <div class="body"><h3>Paquete Corporativo / Eventos</h3><div class="meta">2 h de vuelo · hasta 3 visitas</div><div class="price">$3,500</div><div class="dep">40% al iniciar ($1,400) · 60% al finalizar, o todo al final</div>
-    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20reservar%20el%20Paquete%20Corporativo%20%2F%20Eventos%20(%243%2C500).%20Fecha%20y%20lugar%3A%20">Reservar Vuelo</a></div>
-   </article>
+  <div class="cta-big">
+   <h2>Cuéntanos qué quieres y te cotizamos</h2>
+   <p>Cada vuelo es distinto, así que el precio se acuerda contigo por WhatsApp según lo que quieras grabar, el lugar y el tiempo de vuelo.</p>
+   <a class="btn xl" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20cotizar%20un%20vuelo.%20Qu%C3%A9%20quiero%20grabar%2C%20lugar%20y%20fecha%3A%20">COTIZACIÓN POR WHATSAPP</a>
+   <small>Escríbenos al 55 4962 4045 · Pago: 40% al iniciar y 60% al finalizar, o todo al final</small>
   </div>
-  <p class="note">Paga 40% al iniciar el servicio y 60% al finalizar, o si prefieres, todo el pago hasta el final. Aceptamos terminal bancaria, transferencia o efectivo.</p>
-
-  <div class="pers">
-   <h3>Paquete Personalizado</h3>
-   <p>¿Varias ubicaciones, más tiempo de vuelo o algo especial? Envíanos los detalles de tu proyecto por WhatsApp y acordamos un precio a tu medida.</p>
-   <a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20cotizar%20un%20paquete%20personalizado">Cotizar por WhatsApp</a>
-  </div>
- </div>
-</section>
-
-<section class="sec" id="comparar">
- <div class="wrap">
-  <h2 class="center">Compara los paquetes</h2>
-  <p class="lead center">El DJI Neo vuela aprox. 15 minutos por batería. Paga 40% al iniciar y 60% al finalizar, o todo el pago hasta el final — tú eliges.</p>
-  <div class="cmp" id="cmp"></div>
  </div>
 </section>
 
 <section class="sec pk-sec" id="portafolio">
  <div class="wrap port">
   <h2 class="center">Portafolio</h2>
-  <p class="lead center">Explora nuestra colección de proyectos aéreos realizados en CDMX.</p>
+  <p class="lead center">Una muestra de cómo se ve la CDMX desde el aire. Pronto, más tomas propias.</p>
   <img loading="lazy" src="https://static.wixstatic.com/media/9a8001_31db73dd7de744fe80221b7ce2469b5d~mv2.jpg/v1/fill/w_1600,h_900,al_c,q_80/port.jpg" alt="Vista aérea de edificios en la ciudad">
  </div>
 </section>
@@ -244,9 +220,9 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
  <div class="wrap">
   <h2 class="center" style="margin-bottom:40px">Preguntas frecuentes</h2>
   <div class="faq">
-   <details open><summary>¿En cuánto tiempo recibo mi material?</summary><p>Entre 24 y 48 horas después del vuelo, ya editado. El Paquete Express se entrega en 24 horas.</p></details>
+   <details open><summary>¿En cuánto tiempo recibo mi material?</summary><p>El tiempo de entrega lo acordamos contigo al cotizar, según lo que grabemos.</p></details>
    <details><summary>¿Qué pasa si llueve o hay viento fuerte en CDMX?</summary><p>Por seguridad no volamos con lluvia ni viento fuerte. Reprogramamos tu vuelo sin costo y tu anticipo se respeta para la nueva fecha.</p></details>
-   <details><summary>¿Es seguro volar en interiores o cerca de invitados?</summary><p>Sí. Usamos un dron ultracompacto con protección integral de hélices, ideal para interiores y tomas cercanas a personas. Siempre mantenemos distancia prudente y planificamos cada toma.</p></details>
+   <details><summary>¿Vuelan en interiores o con poca luz?</summary><p>No. Volamos solo en exteriores y con buena luz. Usamos un dron ultracompacto con protección de hélices, pero no lo usamos dentro de edificios ni en lugares de poca iluminación.</p></details>
    <details><summary>¿Cómo funciona el pago?</summary><p>Puedes pagar 40% al iniciar el servicio y 60% al finalizar, o si lo prefieres, todo el pago hasta el final. Aceptamos terminal bancaria (tarjeta de crédito o débito), transferencia o efectivo.</p></details>
    <details><summary>¿Cubren toda la Ciudad de México?</summary><p>Sí, operamos en todas las alcaldías de la CDMX. En zonas más alejadas se suma un cargo de traslado fijo, que ves abajo según tu alcaldía.</p></details>
    <details><summary>¿Puedo volar un dron en cualquier lugar?</summary><p>No. La autoridad aeronáutica (AFAC) restringe el vuelo de drones cerca de aeropuertos, el Bosque de Chapultepec y otros inmuebles. Es responsabilidad del cliente confirmar que el lugar del vuelo no esté en una zona restringida antes de reservar. Si tienes dudas sobre tu ubicación, pregúntanos por WhatsApp antes de agendar.</p></details>
@@ -257,7 +233,7 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
 <section class="sec pk-sec" id="traslado">
  <div class="wrap">
   <h2 class="center">Costo de traslado por alcaldía</h2>
-  <p class="lead center">Precios de paquetes ya incluyen traslado en la Zona 1. En el resto se suma un cargo fijo, sin sorpresas.</p>
+  <p class="lead center">La cotización ya incluye el traslado en la Zona 1. En el resto se suma un cargo fijo, sin sorpresas.</p>
   <div class="grid3" id="zonas">
    <article class="svc"><div style="padding:22px 22px 24px">
     <h3>Zona 1 · Incluido</h3>
@@ -283,7 +259,7 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
  <div class="wrap contact">
   <div class="info">
    <h2>Contáctanos</h2>
-   <p>Estamos listos para capturar tu visión desde el cielo. Operamos en todas las alcaldías de la Ciudad de México con tecnología de punta. Según tu zona puede sumarse un cargo de traslado.</p>
+   <p>Cuéntanos qué quieres recordar o grabar desde el aire. Operamos en todas las alcaldías de la Ciudad de México y, según tu zona, puede sumarse un cargo de traslado.</p>
    <h4>Ubicación</h4><p>Ciudad de México, México</p>
    <h4>Horario</h4><p>Lunes a Viernes: 4:00–7:00 p.m.<br>Sábado y Domingo: 10:00 a.m.–7:00 p.m.</p>
    <p style="margin-top:28px"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045">Escríbenos por WhatsApp</a></p>
@@ -293,15 +269,13 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
    <label>Apellidos *<input name="apellidos" required placeholder="Tus apellidos"></label>
    <label class="full">Correo electrónico *<input name="correo" type="email" required placeholder="ejemplo@correo.com"></label>
    <label class="full">Teléfono / WhatsApp<input name="tel" type="tel" placeholder="55 1234 5678"></label>
-   <label class="full">Tipo de proyecto *
+   <label class="full">¿Qué quieres hacer? *
     <select name="tipo" required>
      <option value="">Selecciona una opción</option>
-     <option>Fotografía y Video Inmobiliario</option>
-     <option>Seguimiento de Obra y Construcción</option>
-     <option>Eventos Sociales y Corporativos</option>
-     <option>Inspecciones Visuales Técnicas</option>
-     <option>Mapeo Visual y Fotogrametría</option>
-     <option>Paquete Personalizado</option>
+     <option>Vuelo recreativo</option>
+     <option>Recuerdo en video y fotos</option>
+     <option>Zona de difícil acceso</option>
+     <option>Otro (lo explico en el mensaje)</option>
     </select></label>
    <label class="full">Mensaje *<textarea name="msg" required placeholder="Cuéntanos de tu proyecto: fecha, alcaldía, qué quieres capturar…"></textarea></label>
    <div class="full"><button class="btn" type="submit">Enviar por WhatsApp</button></div>
@@ -339,22 +313,6 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
 
 <script>
 document.getElementById('yr').textContent=new Date().getFullYear();
-// tarjetas comparativas
-const F=['Tiempo de vuelo','Visitas','Fotos editadas','Video 4K','Corrección de color','Estabilización','Música libre de derechos','Logo de tu marca','Tomas en interiores','Títulos animados','1 ronda de cambios','Entrega','Reprogramación gratis por clima','Forma de pago'];
-const Y='✓',N='✗';
-const PAGO='40% al iniciar / 60% al final, o todo al final';
-const P=[
- {n:'EXPRESS',p:'$1,000',v:['~30 min (2 baterías)','1','10','30 s',Y,N,N,N,N,N,N,'24 h',Y,PAGO]},
- {n:'PRO',p:'$2,200',v:['~1 h (4 baterías)','hasta 2','25 HDR','1.5 min',Y,Y,Y,Y,N,N,N,'24-48 h',Y,PAGO]},
- {n:'CORPORATIVO',p:'$3,500',v:['~2 h (8 baterías)','hasta 3','galería completa','resumen cinematográfico',Y,Y,Y,Y,Y,Y,Y,'48 h',Y,PAGO]},
- {n:'PERSONALIZADO',p:'A cotizar',c:1,v:['a tu medida','a tu medida','a tu medida','a tu medida',Y,Y,Y,Y,Y,Y,Y,'según proyecto',Y,'se acuerda por WhatsApp']}
-];
-const cmp=document.getElementById('cmp');
-P.forEach(k=>{
- const rows=F.map((f,i)=>{const v=k.v[i];const cls=v===Y?'yes':v===N?'no':'';return `<li><b>${f}</b><span class="${cls}">${v}</span></li>`}).join('');
- const head=`<div><h3>${k.n}</h3><div class="cprice">${k.p}</div>${k.c?'<a class="btn custom-cta" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20cotizar%20un%20paquete%20personalizado">Cotizar por WhatsApp</a>':''}</div>`;
- cmp.insertAdjacentHTML('beforeend',`<article class="cc${k.c?' custom':''}">${head}<ul>${rows}</ul></article>`);
-});
 // formulario -> WhatsApp
 document.getElementById('form').addEventListener('submit',e=>{
  e.preventDefault();
