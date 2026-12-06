@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al Vuelo | Fotografía y video con dron en CDMX</title>
+<meta name="description" content="Fotografía aérea, video 4K y recorridos con dron en toda la CDMX. Entrega en 24-48 h con edición profesional incluida.">
+<meta property="og:title" content="Al Vuelo | Dron en CDMX">
+<meta property="og:description" content="Tu proyecto desde el cielo en CDMX, entregado en tiempo récord.">
+<meta property="og:image" content="https://static.wixstatic.com/media/9a8001_f3df4c2b0b244d388168ae01eb590e52~mv2.jpg/v1/fill/w_1200,h_630,al_c,q_80/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%230B0F19'/><path d='M14 38 L32 18 L50 38 L40 38 L32 29 L24 38 Z' fill='%23F59E0B'/></svg>">
+<style>
+:root{--bg:#0B0F19;--bg2:#131B2E;--card:#0B0F19;--line:#2A3348;--amber:#F59E0B;--amber2:#FBBF24;--txt:#FFFFFF;--muted:#B8C0D0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Roboto,Arial,sans-serif;line-height:1.55}
+h1,h2,h3,.brand{font-family:Montserrat,Arial,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,92%);margin:0 auto}
+section{scroll-margin-top:72px}
+.btn{display:inline-block;background:var(--amber);color:#0B0F19;font-weight:700;padding:12px 22px;border-radius:6px;transition:background .2s,transform .2s;border:0;cursor:pointer;font-size:16px;font-family:Roboto,Arial,sans-serif}
+.btn:hover{background:var(--amber2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--amber);border:2px solid var(--amber)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(11,15,25,.96);backdrop-filter:blur(6px);border-bottom:1px solid #1b2234}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.3px}
+.brand span{color:var(--amber)}
+.brand svg{width:30px;height:30px}
+.menu{display:flex;gap:28px;align-items:center;font-weight:500}
+.menu a:not(.btn):hover{color:var(--amber)}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
+.burger svg{width:28px;height:28px}
+/* hero */
+.hero{position:relative;min-height:600px;display:flex;align-items:center;background:#0B0F19 url("https://static.wixstatic.com/media/9a8001_f3df4c2b0b244d388168ae01eb590e52~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_80/hero.jpg") center/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,15,25,.88) 0%,rgba(11,15,25,.55) 55%,rgba(11,15,25,.2) 100%)}
+.hero .wrap{position:relative;padding:80px 0}
+.hero h1{font-size:clamp(34px,5vw,56px);max-width:640px;margin-bottom:22px}
+.hero p{font-size:18px;max-width:560px;color:#E6EAF2;margin-bottom:30px;font-weight:500}
+/* features */
+.features{background:var(--bg2);padding:60px 0}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.feat img{width:46px;height:46px;border-radius:6px;margin-bottom:14px}
+.feat h3{font-size:22px;margin-bottom:10px}
+.feat p{color:var(--muted);font-size:15px}
+/* generic section */
+.sec{padding:84px 0}
+.sec h2{font-size:clamp(30px,4vw,46px);margin-bottom:14px}
+.sec .lead{color:var(--muted);margin-bottom:40px;max-width:680px}
+.center{text-align:center}
+.center .lead{margin-left:auto;margin-right:auto}
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{background:var(--bg2);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.svc img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.svc div{padding:20px 22px 24px}
+.svc h3{font-size:20px;margin-bottom:8px}
+.svc p{color:var(--muted);font-size:15px}
+/* packages */
+.pk-sec{background:var(--bg2)}
+.pk{background:var(--bg);border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.pk img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.pk .body{padding:24px;display:flex;flex-direction:column;flex:1}
+.pk h3{font-size:22px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:16px}
+.pk .meta{color:var(--muted);font-weight:700;margin-bottom:4px}
+.pk .price{font-size:26px;font-weight:700;margin-bottom:6px}
+.pk .dep{color:var(--muted);font-size:14px;margin-bottom:22px}
+.pk .btn{margin-top:auto;align-self:flex-start}
+.note{color:var(--muted);text-align:center;margin-top:34px;font-weight:500}
+/* compare */
+.cmp{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 24px}
+.cc h3{font-size:22px;letter-spacing:.5px}
+.cc .cprice{color:var(--amber);font-family:Montserrat,Arial,sans-serif;font-weight:800;font-size:30px;margin:6px 0 16px}
+.cc ul{list-style:none}
+.cc li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid #1d2539;font-size:14.5px}
+.cc li b{font-weight:500;color:#E6EAF2}
+.cc li span{text-align:right;color:#fff;font-weight:700}
+.yes{color:var(--amber)!important;font-size:17px}
+.no{color:#6B7280!important;font-size:17px}
+.cc.custom{grid-column:1/-1;border:2px solid var(--amber);display:grid;grid-template-columns:260px 1fr;gap:10px 40px;align-items:start}
+.cc.custom ul{columns:2;column-gap:40px}
+.cc.custom li{break-inside:avoid}
+.custom-cta{margin-top:10px}
+/* personalizado card */
+.pers{max-width:760px;margin:40px auto 0;border:2px solid var(--amber);border-radius:14px;padding:34px;text-align:center;background:var(--bg);box-shadow:0 0 40px rgba(245,158,11,.12)}
+.pers h3{font-size:28px;margin-bottom:12px}
+.pers p{margin-bottom:22px;font-weight:500}
+/* portfolio */
+.port img{width:100%;border-radius:12px;aspect-ratio:16/9;object-fit:cover}
+/* faq */
+.faq{max-width:860px;margin:0 auto}
+.faq details{background:var(--bg2);border-left:4px solid var(--amber);border-radius:8px;padding:20px 24px;margin-bottom:14px}
+.faq summary{font-family:Montserrat,Arial,sans-serif;font-weight:700;font-size:21px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--amber);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--muted);margin-top:12px}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
+.contact h4{color:var(--amber);font-family:Montserrat,Arial,sans-serif;font-size:24px;margin:26px 0 6px}
+.contact .info p{color:#E6EAF2}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+form .full{grid-column:1/-1}
+input,select,textarea{background:transparent;border:1px solid #3A4459;border-radius:6px;color:#fff;padding:12px;font:inherit;font-size:15px}
+select option{background:var(--bg)}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--amber);border-color:transparent}
+/* footer */
+footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:15px}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;align-items:center}
+.foot a{color:var(--amber);font-weight:700}
+/* floating whatsapp */
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.4)}
+.wa svg{width:32px;height:32px;fill:#fff}
+/* responsive */
+@media (max-width:980px){
+ .grid4{grid-template-columns:repeat(2,1fr)}
+ .grid3,.cmp{grid-template-columns:repeat(2,1fr)}
+ .cc.custom{grid-template-columns:1fr}
+ .contact{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+ .menu{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);flex-direction:column;padding:20px;gap:18px;border-bottom:1px solid #1b2234}
+ .menu.open{display:flex}
+ .burger{display:block}
+ .grid4,.grid3,.cmp{grid-template-columns:1fr}
+ .cc.custom ul{columns:1}
+ form{grid-template-columns:1fr}
+ .hero{min-height:520px}
+ .sec{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap nav">
+  <a href="#inicio" class="brand" aria-label="Al Vuelo, inicio">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#F59E0B" stroke-width="4"/><path d="M14 40 L32 20 L50 40 L41 40 L32 30 L23 40 Z" fill="#F59E0B"/></svg>
+   Al <span>Vuelo</span>
+  </a>
+  <button class="burger" aria-label="Abrir menú" onclick="document.querySelector('.menu').classList.toggle('open')">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  </button>
+  <nav class="menu" onclick="if(event.target.tagName==='A')this.classList.remove('open')">
+   <a href="#inicio">Inicio</a>
+   <a href="#servicios">Servicios</a>
+   <a href="#paquetes">Paquetes</a>
+   <a href="#portafolio">Portafolio</a>
+   <a href="#preguntas">Preguntas</a>
+   <a href="#contacto">Contacto</a>
+   <a class="btn" href="#paquetes">Reservar Vuelo</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+ <div class="wrap">
+  <h1>Tu proyecto desde el cielo en CDMX, entregado en tiempo récord.</h1>
+  <p>Fotografía aérea, video 4K y recorridos dinámicos con entrega express en 24-48h y edición profesional incluida. Operamos con tecnología DJI Neo ultracompacta y segura.</p>
+  <a class="btn" href="#paquetes">Reservar Vuelo</a>
+ </div>
+</section>
+
+<section class="features">
+ <div class="wrap grid4">
+  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_8aeba493fac948ed9a8df359337359d0~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i1.jpg" alt=""><h3>Cobertura 100% CDMX</h3><p>Nos movemos a cualquier alcaldía sin costos ocultos de traslado.</p></div>
+  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_ad64b43b42864de78ecd7d9464d06444~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i2.jpg" alt=""><h3>Entrega Express</h3><p>Material editado listo en 24 a 48 horas para que tu proyecto avance rápido.</p></div>
+  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_1a7877219cc641ad90c0e478f7f0d0a9~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i3.jpg" alt=""><h3>Edición Incluida</h3><p>Corrección de color, cortes dinámicos y música listos para publicar.</p></div>
+  <div class="feat"><img src="https://static.wixstatic.com/media/9a8001_26ac0327ea1f4b9aa0bee857bf9afc6d~mv2.jpg/v1/fill/w_96,h_96,al_c,q_85/i4.jpg" alt=""><h3>Pago Flexible</h3><p>Aparta tu fecha y liquida con tarjeta, transferencia o efectivo al finalizar el servicio.</p></div>
+ </div>
+</section>
+
+<section class="sec" id="servicios">
+ <div class="wrap">
+  <h2>Catálogo de Servicios</h2>
+  <p class="lead">Todo lo que podemos capturar desde el aire en la Ciudad de México.</p>
+  <div class="grid3">
+   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_db4dbdf47fb94ec2aeab23b44c9e7b43~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s1.jpg" alt="Edificio residencial fotografiado con dron"><div><h3>Fotografía y Video Inmobiliario</h3><p>Tomas aéreas y recorridos fluidos en interiores y exteriores para acelerar ventas y rentas.</p></div></article>
+   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_559cdf4959c94dba88310fbb276c9929~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s2.jpg" alt="Obra en construcción vista desde arriba"><div><h3>Seguimiento de Obra y Construcción</h3><p>Bitácora visual periódica para arquitectos y constructoras con seguimiento en tiempo real.</p></div></article>
+   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_8666012801f94a0b8ecd5a2224e8b2a8~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s3.jpg" alt="Dron grabando un evento"><div><h3>Eventos Sociales y Corporativos</h3><p>Tomas dinámicas y seguras cerca de los invitados gracias a la protección integral de hélices.</p></div></article>
+   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_d1f78755bf4c49319b838532ea1b2fe0~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s4.jpg" alt="Inspección de azotea con dron"><div><h3>Inspecciones Visuales Técnicas</h3><p>Revisión segura de azoteas, fachadas y zonas altas sin andamios para máxima precisión.</p></div></article>
+   <article class="svc"><img loading="lazy" src="https://static.wixstatic.com/media/9a8001_f59c30378b284f5297865c7d7615f2a2~mv2.jpg/v1/fill/w_720,h_540,al_c,q_80/s5.jpg" alt="Mapeo de terreno con dron"><div><h3>Mapeo Visual y Fotogrametría</h3><p>Ortofotos y modelos visuales 2D/3D para análisis de terrenos y planificación estratégica.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="sec pk-sec" id="paquetes">
+ <div class="wrap">
+  <h2 class="center">Paquetes</h2>
+  <p class="lead center" style="margin-left:auto;margin-right:auto;text-align:center">Elige tu paquete y aparta tu fecha por WhatsApp.</p>
+  <div class="grid3">
+   <article class="pk">
+    <img loading="lazy" src="https://static.wixstatic.com/media/9a8001_9fb8d97a30074c1594e0b710bbbd8a42~mv2.jpg/v1/fill/w_720,h_495,al_c,q_80/p1.jpg" alt="Toma aérea de la ciudad">
+    <div class="body"><h3>Paquete Express</h3><div class="meta">30 min de vuelo · 1 visita</div><div class="price">$1,000</div><div class="dep">Anticipo $300 · resto al terminar</div>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20reservar%20el%20Paquete%20Express%20(%241%2C000).%20Fecha%20y%20lugar%3A%20">Reservar Vuelo</a></div>
+   </article>
+   <article class="pk">
+    <img loading="lazy" src="https://static.wixstatic.com/media/9a8001_811b3af59a9c4b23ba4bf03bc84eca0a~mv2.jpg/v1/fill/w_720,h_495,al_c,q_80/p2.jpg" alt="Piloto de dron en una obra">
+    <div class="body"><h3>Paquete Pro Inmobiliario / Obra</h3><div class="meta">1 h de vuelo · hasta 2 visitas</div><div class="price">$2,200</div><div class="dep">Anticipo $660 · resto al terminar</div>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20reservar%20el%20Paquete%20Pro%20Inmobiliario%20%2F%20Obra%20(%242%2C200).%20Fecha%20y%20lugar%3A%20">Reservar Vuelo</a></div>
+   </article>
+   <article class="pk">
+    <img loading="lazy" src="https://static.wixstatic.com/media/9a8001_1841b97a2f4847bfb9309d1baeffc3f8~mv2.jpg/v1/fill/w_720,h_495,al_c,q_80/p3.jpg" alt="Dron en un evento corporativo">
+    <div class="body"><h3>Paquete Corporativo / Eventos</h3><div class="meta">2 h de vuelo · hasta 3 visitas</div><div class="price">$3,500</div><div class="dep">Anticipo $1,050 · resto al terminar</div>
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20reservar%20el%20Paquete%20Corporativo%20%2F%20Eventos%20(%243%2C500).%20Fecha%20y%20lugar%3A%20">Reservar Vuelo</a></div>
+   </article>
+  </div>
+  <p class="note">Aparta con 30%; el 70% restante se paga al terminar el servicio con terminal bancaria, transferencia o efectivo.</p>
+
+  <div class="pers">
+   <h3>Paquete Personalizado</h3>
+   <p>¿Varias ubicaciones, más tiempo de vuelo o algo especial? Envíanos los detalles de tu proyecto por WhatsApp y acordamos un precio a tu medida.</p>
+   <a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20cotizar%20un%20paquete%20personalizado">Cotizar por WhatsApp</a>
+  </div>
+ </div>
+</section>
+
+<section class="sec" id="comparar">
+ <div class="wrap">
+  <h2 class="center">Compara los paquetes</h2>
+  <p class="lead center">El DJI Neo vuela aprox. 15 minutos por batería. El resto del pago se cubre al terminar con terminal, transferencia o efectivo.</p>
+  <div class="cmp" id="cmp"></div>
+ </div>
+</section>
+
+<section class="sec pk-sec" id="portafolio">
+ <div class="wrap port">
+  <h2 class="center">Portafolio</h2>
+  <p class="lead center">Explora nuestra colección de proyectos aéreos realizados en CDMX.</p>
+  <img loading="lazy" src="https://static.wixstatic.com/media/9a8001_31db73dd7de744fe80221b7ce2469b5d~mv2.jpg/v1/fill/w_1600,h_900,al_c,q_80/port.jpg" alt="Vista aérea de edificios en la ciudad">
+ </div>
+</section>
+
+<section class="sec" id="preguntas">
+ <div class="wrap">
+  <h2 class="center" style="margin-bottom:40px">Preguntas frecuentes</h2>
+  <div class="faq">
+   <details open><summary>¿En cuánto tiempo recibo mi material?</summary><p>Entre 24 y 48 horas después del vuelo, ya editado. El Paquete Express se entrega en 24 horas.</p></details>
+   <details><summary>¿Qué pasa si llueve o hay viento fuerte en CDMX?</summary><p>Por seguridad no volamos con lluvia ni viento fuerte. Reprogramamos tu vuelo sin costo y tu anticipo se respeta para la nueva fecha.</p></details>
+   <details><summary>¿Es seguro volar en interiores o cerca de invitados?</summary><p>Sí. Usamos un dron ultracompacto con protección integral de hélices, ideal para interiores y tomas cercanas a personas. Siempre mantenemos distancia prudente y planificamos cada toma.</p></details>
+   <details><summary>¿Cómo funciona el pago?</summary><p>Apartas tu fecha con un anticipo del 30%. El 70% restante se liquida al terminar el vuelo con terminal bancaria (tarjeta de crédito o débito), transferencia o efectivo.</p></details>
+   <details><summary>¿Cubren toda la Ciudad de México?</summary><p>Sí, operamos en todas las alcaldías de la CDMX sin costos ocultos de traslado.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="sec pk-sec" id="contacto">
+ <div class="wrap contact">
+  <div class="info">
+   <h2>Contáctanos</h2>
+   <p>Estamos listos para capturar tu visión desde el cielo. Operamos en todas las alcaldías de la Ciudad de México con tecnología de punta.</p>
+   <h4>Ubicación</h4><p>Ciudad de México, México</p>
+   <h4>Horario</h4><p>Lunes a Viernes: 4:00–7:00 p.m.<br>Sábado y Domingo: 10:00 a.m.–7:00 p.m.</p>
+   <p style="margin-top:28px"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/525549624045">Escríbenos por WhatsApp</a></p>
+  </div>
+  <form id="form">
+   <label>Nombre *<input name="nombre" required placeholder="Tu nombre"></label>
+   <label>Apellidos *<input name="apellidos" required placeholder="Tus apellidos"></label>
+   <label class="full">Correo electrónico *<input name="correo" type="email" required placeholder="ejemplo@correo.com"></label>
+   <label class="full">Teléfono / WhatsApp<input name="tel" type="tel" placeholder="55 1234 5678"></label>
+   <label class="full">Tipo de proyecto *
+    <select name="tipo" required>
+     <option value="">Selecciona una opción</option>
+     <option>Fotografía y Video Inmobiliario</option>
+     <option>Seguimiento de Obra y Construcción</option>
+     <option>Eventos Sociales y Corporativos</option>
+     <option>Inspecciones Visuales Técnicas</option>
+     <option>Mapeo Visual y Fotogrametría</option>
+     <option>Paquete Personalizado</option>
+    </select></label>
+   <label class="full">Mensaje *<textarea name="msg" required placeholder="Cuéntanos de tu proyecto: fecha, alcaldía, qué quieres capturar…"></textarea></label>
+   <div class="full"><button class="btn" type="submit">Enviar por WhatsApp</button></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap foot">
+  <div><strong style="color:#fff">Al Vuelo</strong> · Cobertura: toda la CDMX</div>
+  <div>Horario: Lun-Vie 4-7 p.m. y Sáb-Dom 10 a.m.-7 p.m.</div>
+  <a target="_blank" rel="noopener" href="https://wa.me/525549624045">WhatsApp 55 4962 4045</a>
+ </div>
+ <div class="wrap" style="margin-top:14px;font-size:13px">© <span id="yr"></span> Al Vuelo. Todos los derechos reservados.</div>
+</footer>
+
+<a class="wa" target="_blank" rel="noopener" href="https://wa.me/525549624045" aria-label="Escríbenos por WhatsApp">
+ <svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.9 1.2 1.3-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.8 22 26.3 16 26.3zm6-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+// tarjetas comparativas
+const F=['Tiempo de vuelo','Visitas','Fotos editadas','Video 4K','Corrección de color','Estabilización','Música libre de derechos','Logo de tu marca','Tomas en interiores','Títulos animados','1 ronda de cambios','Entrega','Reprogramación gratis por clima','Anticipo'];
+const Y='✓',N='✗';
+const P=[
+ {n:'EXPRESS',p:'$1,000',v:['~30 min (2 baterías)','1','10','30 s',Y,N,N,N,N,N,N,'24 h',Y,'$300']},
+ {n:'PRO',p:'$2,200',v:['~1 h (4 baterías)','hasta 2','25 HDR','1.5 min',Y,Y,Y,Y,N,N,N,'24-48 h',Y,'$660']},
+ {n:'CORPORATIVO',p:'$3,500',v:['~2 h (8 baterías)','hasta 3','galería completa','resumen cinematográfico',Y,Y,Y,Y,Y,Y,Y,'48 h',Y,'$1,050']},
+ {n:'PERSONALIZADO',p:'A cotizar',c:1,v:['a tu medida','a tu medida','a tu medida','a tu medida',Y,Y,Y,Y,Y,Y,Y,'según proyecto',Y,'se acuerda por WhatsApp']}
+];
+const cmp=document.getElementById('cmp');
+P.forEach(k=>{
+ const rows=F.map((f,i)=>{const v=k.v[i];const cls=v===Y?'yes':v===N?'no':'';return `<li><b>${f}</b><span class="${cls}">${v}</span></li>`}).join('');
+ const head=`<div><h3>${k.n}</h3><div class="cprice">${k.p}</div>${k.c?'<a class="btn custom-cta" target="_blank" rel="noopener" href="https://wa.me/525549624045?text=Hola%20Al%20Vuelo%2C%20quiero%20cotizar%20un%20paquete%20personalizado">Cotizar por WhatsApp</a>':''}</div>`;
+ cmp.insertAdjacentHTML('beforeend',`<article class="cc${k.c?' custom':''}">${head}<ul>${rows}</ul></article>`);
+});
+// formulario -> WhatsApp
+document.getElementById('form').addEventListener('submit',e=>{
+ e.preventDefault();
+ const d=Object.fromEntries(new FormData(e.target));
+ const t=`Hola Al Vuelo, soy ${d.nombre} ${d.apellidos}.\nCorreo: ${d.correo}${d.tel?`\nTeléfono: ${d.tel}`:''}\nProyecto: ${d.tipo}\n\n${d.msg}`;
+ window.open('https://wa.me/525549624045?text='+encodeURIComponent(t),'_blank');
+});
+</script>
+</body>
+</html>
