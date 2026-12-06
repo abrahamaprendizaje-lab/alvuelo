@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%230B0F19'/><path d='M14 38 L32 18 L50 38 L40 38 L32 29 L24 38 Z' fill='%23F59E0B'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' aria-hidden='true'><g stroke='#F59E0B' stroke-width='3' stroke-linecap='round' fill='none'><path d='M22 28 L12 16 M42 28 L52 16 M22 36 L12 48 M42 36 L52 48'/><circle cx='11' cy='14' r='7'/><circle cx='53' cy='14' r='7'/><circle cx='11' cy='50' r='7'/><circle cx='53' cy='50' r='7'/></g><rect x='20' y='26' width='24' height='12' rx='6' fill='#F59E0B'/><path d='M32 22 L38 29 L26 29 Z' fill='#0B0F19'/><circle cx='32' cy='32' r='2.2' fill='#0B0F19'/></svg>">
 <style>
 :root{--bg:#0B0F19;--bg2:#131B2E;--card:#0B0F19;--line:#2A3348;--amber:#F59E0B;--amber2:#FBBF24;--txt:#FFFFFF;--muted:#B8C0D0}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -28,9 +28,9 @@ section{scroll-margin-top:72px}
 /* header */
 header{position:sticky;top:0;z-index:50;background:rgba(11,15,25,.96);backdrop-filter:blur(6px);border-bottom:1px solid #1b2234}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;letter-spacing:.3px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:24px;letter-spacing:.5px}
 .brand span{color:var(--amber)}
-.brand svg{width:30px;height:30px}
+.brand svg{width:44px;height:44px;flex-shrink:0}
 .menu{display:flex;gap:28px;align-items:center;font-weight:500}
 .menu a:not(.btn):hover{color:var(--amber)}
 .burger{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:6px}
@@ -152,7 +152,7 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
 <header>
  <div class="wrap nav">
   <a href="#inicio" class="brand" aria-label="Al Vuelo, inicio">
-   <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="#F59E0B" stroke-width="4"/><path d="M14 40 L32 20 L50 40 L41 40 L32 30 L23 40 Z" fill="#F59E0B"/></svg>
+   <svg viewBox="0 0 64 64" aria-hidden="true"><g stroke="#F59E0B" stroke-width="3" stroke-linecap="round" fill="none"><path d="M22 28 L12 16 M42 28 L52 16 M22 36 L12 48 M42 36 L52 48"/><circle cx="11" cy="14" r="7"/><circle cx="53" cy="14" r="7"/><circle cx="11" cy="50" r="7"/><circle cx="53" cy="50" r="7"/></g><rect x="20" y="26" width="24" height="12" rx="6" fill="#F59E0B"/><path d="M32 22 L38 29 L26 29 Z" fill="#0B0F19"/><circle cx="32" cy="32" r="2.2" fill="#0B0F19"/></svg>
    Al <span>Vuelo</span>
   </a>
   <button class="burger" aria-label="Abrir menú" onclick="document.querySelector('.menu').classList.toggle('open')">
@@ -300,7 +300,7 @@ footer{border-top:1px solid #1b2234;padding:34px 0;color:var(--muted);font-size:
 
 <footer>
  <div class="wrap foot">
-  <div><strong style="color:#fff">Al Vuelo</strong> · Cobertura: toda la CDMX</div>
+  <div><strong style="color:#fff">Al <span style="color:var(--amber)">Vuelo</span></strong> · Cobertura: toda la CDMX</div>
   <div>Horario: Lun-Vie 4-7 p.m. y Sáb-Dom 10 a.m.-7 p.m.</div>
   <a target="_blank" rel="noopener" href="https://wa.me/525549624045">WhatsApp 55 4962 4045</a>
  </div>
